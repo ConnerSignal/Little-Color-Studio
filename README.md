@@ -25,7 +25,7 @@ Just open the [index.html](index.html) file in any web browser and start colorin
 
 ```bash
 # Simply open the HTML file
-open Little-Color-Studio.html
+open index.html
 ```
 
 ## 🤝 The Lesson
