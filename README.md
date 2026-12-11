@@ -21,7 +21,7 @@ I realized that for the coloring experience to be complete, people needed the to
 
 ## 🛠️ How to Use
 
-Just open the [Little-Color-Studio.html](Little-Color-Studio.html) file in any web browser and start coloring!
+Just open the [index.html](index.html) file in any web browser and start coloring!
 
 ```bash
 # Simply open the HTML file
